@@ -1,0 +1,7 @@
+Flask==2.0.2
+matplotlib==3.4.3
+pandas==1.3.3
+numpy==1.21.2
+dateutil==2.8.2
+pytz==2021.1
+plotly==5.3.1
